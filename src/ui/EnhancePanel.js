@@ -4,6 +4,7 @@
   const { h } = NS.dom;
   let nextId = 0;
 
+  // EnhancePanel: UI for adjusting brightness, contrast, straighten, and other enhancements.
   class EnhancePanel {
     #root;
     #rule;

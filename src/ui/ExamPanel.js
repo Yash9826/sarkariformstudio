@@ -3,6 +3,7 @@
  * required file (photo / signature / thumb / declaration) and download them
  * one by one or together as a ZIP. yash
  * comment added to heck commit
+ * adding another for git commit --amned --no-edit
  */
 (function (root) {
   'use strict';
